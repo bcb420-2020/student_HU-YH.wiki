@@ -12,9 +12,9 @@
 
 * Start afternoon Jan 10th, 2020
 
-* Complete
+* Complete: 11pm Jan 10th, 2020
 
-* Time Spent: 
+* Time Spent: 2 hour
 
 # Progress
 
@@ -34,7 +34,13 @@
 
 ### Docker
 
+* Download Docker and run, restart for hyper-v
 
+* Docker failed to launch.
+
+* By call **systeminfo** under commandline, motherboard setting for virtual machine requires change.
+
+* Went to BIOS and enabled virtual machine.
 
 # Result
 
@@ -55,3 +61,5 @@
 # Reference 
 
 1. [Spring 2020 BCB420 Unit1 note](https://bcb420-2020.github.io/General_course_prep)
+
+2. https://docs.microsoft.com/en-us/virtualization/hyper-v-on-windows/reference/hyper-v-requirements
