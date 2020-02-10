@@ -16,6 +16,14 @@
 
 1. [Journal 1](https://github.com/bcb420-2020/student_HU-YH/wiki/Week-1-Journal)
 
+2. [Journal 2](https://github.com/bcb420-2020/student_HU-YH/wiki/Review(Week2&3))
+
+3. [Journal 3](https://github.com/bcb420-2020/student_HU-YH/wiki/Assignemtn1-DataSet)
+
+4. [Journal 4](https://github.com/bcb420-2020/student_HU-YH/wiki/Assignemtn1)
+
+5. [Journal 5](https://github.com/bcb420-2020/student_HU-YH/wiki/Homework-Assignment)
+
 ## Insights
 
 https://github.com/bcb420-2020/student_HU-YH/wiki/insights
