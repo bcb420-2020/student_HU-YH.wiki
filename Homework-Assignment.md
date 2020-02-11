@@ -12,19 +12,19 @@ Search for with keyword **bioinformatics annotation** and **senesence**
 
 ## What sort of data is it? What sort of information does it offer us?
 
-
+Integrated information about senesence-related gene such as LM network, GO annotations, differential expression levels between senescent and growingsamples, gene targeted information, literature mining information, etc.
 
 ## When and where was it published? Was it published?
 
-
+It was published early 2017. 
 
 ## Is this annotation set updated regularly or is it a static source?
 
-Looks like static, no update since 2017.
+Looks like static, no update since release.
 
-## Where can I find this data? (link to the download web address or ftp site or publication where it can be found)
+## Where can I find this data? 
 
-
+[http://bioinfo.au.tsinghua.edu.cn/member/xwwang/HCSGD/]
 
 ## How is the data formatted and released? Does it exist in some sort of standard file format?
 
@@ -32,7 +32,11 @@ Looks like static, no update since 2017.
 
 ## What identifiers are associated with these annotations?
 
-GEO, GO
+GEO, GO, Entrez
+
+# Result
+
+HCSGD look like a student-made annotation database with no further update. The coverage is narrow.
 
 # Next step
 
