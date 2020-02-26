@@ -2,7 +2,7 @@
 
 Immune response for GO:BP, immune system for Reactome, and TYROBP causal work for wiki pathway.
 
-# How many genes are in each of the above genesets returned? (hint, in the Detailed results tab of g:profiler results if you click on the arrows next to the stats heading you will be able to see the number of genes in a term, number of genes in your query and number of genes in your query that are also in your term)
+# How many genes are in each of the above genesets returned? 
 
 2286 for GO:BP, 2146 for Reactome, 61 for TYROBY causal work
 
@@ -20,8 +20,10 @@ Wiki Pathway:TYROBP Causal Network
 
 # Which of the 4 ovarian cancer expression subtypes do you think this list represents?
 
-
+Immunoreactive, top terms returned by GO:BP and reactome are obviously related to this subtype. In addition, TYROBP encodes transmembrane signaling polypeptide which contains an immunoreceptor tyrosine-based activation motif.
 
 # Bonus: The top gene returned for this comparison is TFEC (ensembl gene id:ENSG00000105967). Is it found annotated in any of the pathways returned by g:profiler for our query? What terms is it associated with in g:profiler?
 
+Yes, in GO:BP result.
 
+response to stimulus, response to stress and cellular response to stimulus
