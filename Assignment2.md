@@ -2,7 +2,7 @@
 
 Complete assignment 2
 
-#Result
+# Result
 
 ## plot with desired points highlighted by edgeR or limma
 
