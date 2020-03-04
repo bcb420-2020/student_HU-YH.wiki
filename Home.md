@@ -24,6 +24,8 @@
 
 5. [Journal 5](https://github.com/bcb420-2020/student_HU-YH/wiki/Homework-Assignment)
 
+6. [Journal 6](https://github.com/bcb420-2020/student_HU-YH/wiki/Homework-Assignment2)
+
 ## Insights
 
 https://github.com/bcb420-2020/student_HU-YH/wiki/insights
