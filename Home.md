@@ -30,7 +30,7 @@
 
 8. [Journal 8](https://github.com/bcb420-2020/student_HU-YH/wiki/Docker)
 
-9. [Journal 6](https://github.com/bcb420-2020/student_HU-YH/wiki/Homework-Assignment-3)
+9. [Journal 9](https://github.com/bcb420-2020/student_HU-YH/wiki/Homework-Assignment-3)
 
 ## Insights
 
