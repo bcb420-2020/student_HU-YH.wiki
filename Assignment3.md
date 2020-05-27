@@ -12,6 +12,8 @@ Chose **No Collapse** when we have no chip platform informaiton.
 
 ## Cytoscape and GSEA in R
 
+For GSEA automation in R, it might be helpful to copy command from GSEA GUI.
+
 When run GSEA, path of document will be saved in result folder and used when run Cytoscape automatically from R. So use result from different machine/container with different file path may cause problem.
 
 ## Cytoscape
